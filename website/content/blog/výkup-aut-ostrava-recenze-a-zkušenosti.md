@@ -66,7 +66,7 @@ Jak obě návštěvy probíhaly od domluvy až po převzetí auta, popsal Luká�
 
 ### Kde najdete další recenze Dobrého výkupu?
 
-Zkušenosti zákazníků z Ostravy, Havířova, Frýdku-Místku i dalších měst si můžete přečíst na firemním profilu **Dobrý výkup v Mapách Google** a v [sekci Recenze na našem webu](https://www.dobryvykup.cz/#recenze). Některé recenze najdete na obou místech.
+Zkušenosti zákazníků z Ostravy, Havířova, Frýdku-Místku i dalších měst si můžete přečíst na firemním profilu **[Dobrý výkup v Mapách Google](https://maps.app.goo.gl/71zR2oeoN5b1PNcN9)** a v **[sekci Recenze na našem webu](https://www.dobryvykup.cz/#recenze)**. Některé recenze najdete na obou místech.
 
 Pokud jste nám prodali auto a chcete se podělit o svou zkušenost, můžete napsat recenzi na Googlu nebo ji přidat přes tlačítko **Zadat recenzi** na našem webu.
 
