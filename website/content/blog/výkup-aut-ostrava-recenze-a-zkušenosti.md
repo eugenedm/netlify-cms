@@ -11,8 +11,6 @@ date: 2025-04-06T22:00:00.000Z
 
 Pokud zvažujete prodej starého auta a chcete se spolehnout na pečlivost, profesionalitu a férový přístup? Máme pro vás radu, jak nejlépe prodat auto bez bazaru, bez rizik a bez zbytečného vyřizování. Vaše auto můžete prodat z pohodlí domova a nemusíte se o nic starat. Bez obav a zbytečné nervozity to zvládne každý. Níže vám poradíme, jak prodat auto Moravskoslezkém kraji od Havířova až po Opavu a to rychle i bezpečně. 
 
-
-
 ![Výkup aut Ostrava](/blog/img/credible-pay-car-.jpg "Výkup aut Ostrava")
 
 ## Proč zvolit Dobrý výkup v Ostravě?
@@ -34,6 +32,43 @@ Pokud zvažujete prodej starého auta a chcete se spolehnout na pečlivost, prof
 **Pan Aleš V.,  Ostrava:** *“Dobrý den! Rád bych se podělil o zkušenost s prodejem mého vozu VW POLO. Za mě nejvyšší spokojenost. S panem Sedláčkem jsme se na všem předem dohodli. Jak na ceně tak na předání vozu a vyřízení veškerého papírování. Velice slušné a profesionální jednání. Pokud někdo váháte s prodejem vašeho vozu, tak určitě tady vede ta správná cesta. Rád bych jim popřál do budoucna hodně spokojených zákazníků.Aleš V.”* **Výkup auta VW Polo**
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__
+
+*Aktualizováno 10. 12. 2026. Dva příběhy a komentáře z výkupů v Ostravě-Porubě a ve Frýdku-Místku doplnil Lukáš Sedláček, zakladatel Dobrého výkupu.* 
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__
+
+### Ostrava-Poruba – Škoda Rapid za domluvenou cenu
+
+Paní Dana měla Rapid od nového. Prodávala ho, protože odcházela do důchodu a auto už nepotřebovala. Při prohlídce upozornila Lukáše na oděrky z parkování na sídlišti a sama nabídla slevu. Lukáš už s nimi při ocenění počítal. Paní Dana dostala převodem celých **200 000 Kč**, na kterých se předem domluvili. Návštěva trvala asi 35 minut.
+
+> *„Sešli jsme se na parkovišti před domem, kde auto stálo. Mělo dost sekanců od dveří ostatních aut a paní Dana mi sama řekla, ať jí to odečtu z ceny. Řekl jsem jí, že u staršího auta s takovými oděrkami počítám a že jsme se na ceně už domluvili. Byla ráda, že dohoda platila.“* říká **Lukáš Sedláček, zakladatel Dobrého výkupu**
+>
+> **Recenze od - Dana M., Ostrava-Poruba:** *"Ráda bych Vám poděkovala za skvělý průběh prodeje mého vozu prostřednictvím [dobryvykup.cz](http://dobryvykup.cz/), Oceňuji zejména profesionální a férový přístup pana Sedláčka, rychlou komunikaci a jasně vysvětlené podmínky celé transakce. Celý proces byl rychlý, bez zbytečného papírování a vše proběhlo přesně tak, jak jsme se předem domluvili. Cítila jsem se jako klient opravdu dobře a s Vašimi službami jsem maximálně spokojená. Určitě Vás budu doporučovat dál všem, kdo budou uvažovat o prodeji svého ojetého auta.*\
+> *Děkuji a přeji mnoho dalších spokojených zákazníků. S pozdravem Dana M., Ostrava"* **Výkup auta Škoda Rapid**
+>
+> \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__
+
+### Frýdek-Místek – Fabia po zimě nenastartovala
+
+Paní Jaroslava nechala auto přes zimu stát před domem. Když Lukáš přijel, Fabia nenastartovala. Nastartoval ji pomocí záložního zdroje, ale s baterií bylo potřeba počítat na výměnu, protože už nefungovala. Domluvili se proto na ceně o **2 000 Kč nižší**, zhruba o náklad na novou baterii. Smlouvy podepsali u paní Jaroslavy doma a peníze dostala v hotovosti.  Ikdyž s malým zpožděním, vše tak bylo kompletně vyřízeno na místě a paní Jaroslava měla po starostech.
+
+> *„Paní Jaroslavě bylo nepříjemné, že auto nenastartovalo a že mě zdržela. I mě to na místě překvapilo, ale ihned jsme si poradili. Řekl jsem jí, ať si z toho nic nedělá. Auto stálo celou zimu a takové věci se stávají. Nakonec jsme si u kávy popovídali, podepsali smlouvy i potřebné dokumenty a loučili se s úsměvem.“* říká **Lukáš Sedláček, zakladatel Dobrého výkupu**
+>
+> **Recenze od - Jaroslava P., Frýdek-Místek:** *"Prodávala jsem auto přes pana Sedláčka a mohu ho vřele doporučit. Vše probíhalo tak,jak mají uvedeno na www.stránkách. A navíc obrovský bonus... slušnost, empatické jednání, profesionalita. Děkuji"* **Výkup auta Škoda Fabia**
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__
+
+Jak obě návštěvy probíhaly od domluvy až po převzetí auta, popsal Lukáš v článku [Jak výkup auta z domu probíhá v praxi](https://www.dobryvykup.cz/blog/2026/05/v%C3%BDkup-auta-z-domu-jak-prodat-auto-pohodln%C4%9B-bezpe%C4%8Dn%C4%9B-a-bez-bazaru).
+
+![Zakladatel Dobrého výkupu Lukáš Sedláček.](/blog/img/icoico80.jpg "Zakladatel Dobrého výkupu komentuje recenze rákazníků.")
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__
+
+### Kde najdete další recenze Dobrého výkupu?
+
+Zkušenosti zákazníků z Ostravy, Havířova, Frýdku-Místku i dalších měst si můžete přečíst na firemním profilu **Dobrý výkup v Mapách Google** a v [sekci Recenze na našem webu](https://www.dobryvykup.cz/#recenze). Některé recenze najdete na obou místech.
+
+Pokud jste nám prodali auto a chcete se podělit o svou zkušenost, můžete napsat recenzi na Googlu nebo ji přidat přes tlačítko **Zadat recenzi** na našem webu.
 
 Další ověřené recenze na výkup auta Ostrava, Havířov, Frýdek-Místek i celou ČR, najdete na stránkách [www.dobryvykup.cz](http://www.dobryvykup.cz/).
 
