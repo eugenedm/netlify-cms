@@ -19,7 +19,7 @@ Při prodeji nebo výkupu auta se mění vlastník vozidla a je nutné zapsat no
 
 * Platnost evidenční kontroly se prodlouží ze 1 roku na 2 roky, tím se usnadní některé pře­pisy.(pokud má auto platnou STK, evidenční kontrola již není potřeba)
 * Přepis lze podat i online přes Portál dopravy.
-* Poplatek za změnu vlastníka činí standardně 800 Kč nebo 600 Kč přes Portál dopravy. 
+* Poplatek za změnu vlastníka činí standardně 800 Kč nebo 650 Kč přes Portál dopravy. 
 
 ## 3. Krok za krokem: Jak přepis vozidla vyřídit
 
@@ -35,7 +35,7 @@ Při prodeji nebo výkupu auta se mění vlastník vozidla a je nutné zapsat no
 
 ### 3.3 Správní poplatek
 
-* 800 Kč za přepis osobního auta pro auto nebo 600 Kč při vyřízení online přes portál dopravy. [ Ministerstvo dopravy+1](https://md.gov.cz/Zivotni-situace/Registr-vozidel/zmena-vlastnika?utm_source=chatgpt.com)
+* 800 Kč za přepis osobního auta pro auto nebo 650 Kč při vyřízení online přes portál dopravy. [ Ministerstvo dopravy+1](https://md.gov.cz/Zivotni-situace/Registr-vozidel/zmena-vlastnika?utm_source=chatgpt.com)
 
 ### 3.4 Evidenční kontrola a STK
 
@@ -45,7 +45,7 @@ Při prodeji nebo výkupu auta se mění vlastník vozidla a je nutné zapsat no
 
 ## 4. Nejčastější chyby a jak se jim vyhnout
 
-* Zapomenutí lhůty 10 dnů na změnu vlastníka. 
+* Nedodržení lhůty 10 pracovních dnů na změnu vlastníka.  
 * Nesprávné údaje v žádosti.
 * Neověřená plná moc.
 * Auto nemá provedenou Evidenční kontrolu, nebo je bez platné STK.
@@ -57,7 +57,7 @@ Mohu přepis vyřídit online?\
 Ano, přes Portál dopravy, pokud máte přístup do portálu veřejné správy. [Portál veřejné správy+1](https://portal.gov.cz/sluzby-vs/zapis-zmeny-vlastnika-vozidla-v-registru-silnicnich-vozidel-S8478?utm_source=chatgpt.com)
 
 Kolik stojí přepis vozidla?\
-Standardně 800 Kč pro osobní auto na úřadě a 600 Kč online.
+Standardně 800 Kč pro osobní auto na úřadě a 650 Kč online.
 
 Musím mít STK?\
 Ano, pokud jde o běžnou situaci. U většiny vozidel platí: STK musí být platná. Pokud není STK aktuálně platná, musí mít auto platnou evidenční kontrolu.
@@ -86,7 +86,7 @@ Nebo můžete využít přímého výkupu auta na stránkách [DobrýVýkup.cz](
 * Malý/velký technický průkaz (příp. oba doklady)
 * Pojištění vozidla (zelená karta se již fyzicky nosit nemusí)
 * Platná STK nebo evidenční kontrola (fyzicky se protokol předkládat nemusí)
-* Správní poplatek 800 Kč, nebo 600 Kč při podání online
+* Správní poplatek 800 Kč, nebo 650 Kč při podání online
 * Žádost o změnu vlastníka vyplněna online, nebo osobně na úřadě
 
   ![jak prodat vozidlo z dědictví](/blog/img/info-icon.png)
