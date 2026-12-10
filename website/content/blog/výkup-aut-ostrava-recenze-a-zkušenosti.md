@@ -58,7 +58,7 @@ Paní Jaroslava nechala auto přes zimu stát před domem. Když Lukáš přijel
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__
 
-Jak obě návštěvy probíhaly od domluvy až po převzetí auta, popsal Lukáš v článku [Jak výkup auta z domu probíhá v praxi](https://www.dobryvykup.cz/blog/2026/05/v%C3%BDkup-auta-z-domu-jak-prodat-auto-pohodln%C4%9B-bezpe%C4%8Dn%C4%9B-a-bez-bazaru).
+Jak obě návštěvy probíhaly od domluvy až po převzetí auta, popsal Lukáš Sedláček zakladatel Dobrého výkupu v článku [Jak výkup auta z domu probíhá v praxi](https://www.dobryvykup.cz/blog/2026/05/v%C3%BDkup-auta-z-domu-jak-prodat-auto-pohodln%C4%9B-bezpe%C4%8Dn%C4%9B-a-bez-bazaru).
 
 ![Zakladatel Dobrého výkupu Lukáš Sedláček.](/blog/img/icoico80.jpg "Zakladatel Dobrého výkupu komentuje recenze rákazníků.")
 
